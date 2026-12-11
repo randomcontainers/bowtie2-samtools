@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/bowtie2 package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/bowtie2 instead.
+name: bowtie2-samtools
+owner: bowtie2
+with: [samtools]
